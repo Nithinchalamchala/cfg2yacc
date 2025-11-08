@@ -571,9 +571,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-- **Author**: Niranjan
-- **GitHub**: [@Niranjan7771](https://github.com/Niranjan7771)
-- **Repository**: [cfg2yacc](https://github.com/Niranjan7771/cfg2yacc)
+- **Author**: AnjaniNithin
+- **GitHub**: [@Nithinchalamchala](https://github.com/Nithinchalamchala)
+- **Repository**: [cfg2yacc](https://github.com/Nithinchalamchala/cfg2yacc)
 
 ---
 
